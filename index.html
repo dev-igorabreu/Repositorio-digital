@@ -29,17 +29,17 @@
             color: #38bdf8;
             margin: 0 10px;
             text-decoration: none;
-            padding: 8px 18px;          /* cria o tamanho interno do botão (vertical horizontal) */
-            border: 1px solid #38bdf8;  /* contorno/borda do botão (espessura estilo cor) */
-            border-radius: 6px;         /* arredonda os cantos do botão em 6px */
-            transition: all 0.3s ease;  /* faz qualquer mudança de estilo acontecer de forma suave em 0.3s */
-            display: inline-block;      /* permite que o padding funcione corretamente em links <a> */
+            padding: 8px 18px;
+            border: 1px solid #38bdf8;
+            border-radius: 6px;
+            transition: all 0.3s ease;
+            display: inline-block;
         }
 
         nav a:hover {
-            background-color: #38bdf8;  /* muda a cor de fundo ao passar o mouse */
-            color: #0f172a;             /* muda a cor do texto ao passar o mouse */
-            box-shadow: 0 0 10px #38bdf8, 0 0 20px #38bdf8; /* cria brilho neon ao redor do botão (deslocamento-x deslocamento-y espalhamento cor) */
+            background-color: #38bdf8;
+            color: #0f172a;
+            box-shadow: 0 0 10px #38bdf8, 0 0 20px #38bdf8;
         }
 
         section {
@@ -51,6 +51,179 @@
             padding: 20px;
             margin-bottom: 20px;
             border-radius: 10px;
+        }
+
+        /* ===== ACCORDION ===== */
+
+        .accordion-btn {
+            width: 100%;
+            background-color: #020617;
+            color: #38bdf8;
+            padding: 15px 20px;
+            border: 1px solid #38bdf8;
+            border-radius: 8px;
+            text-align: left;
+            font-size: 16px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            margin-bottom: 5px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .accordion-btn:hover {
+            background-color: #38bdf8;
+            color: #0f172a;
+            box-shadow: 0 0 10px #38bdf8, 0 0 20px #38bdf8;
+        }
+
+        .accordion-btn .seta {
+            transition: transform 0.3s ease;
+        }
+
+        .accordion-btn.ativo .seta {
+            transform: rotate(180deg);
+        }
+
+        .accordion-conteudo {
+            display: none;
+            background-color: #020617;
+            border: 1px solid #1e3a5f;
+            border-radius: 0 0 8px 8px;
+            padding: 20px;
+            margin-bottom: 10px;
+        }
+
+        .accordion-conteudo.aberto {
+            display: block;
+        }
+
+        .separador {
+            border: none;
+            border-top: 1px solid #1e3a5f;
+            margin: 20px 0;
+        }
+
+        /* ===== PROJETOS ===== */
+
+        .projeto {
+            display: flex;
+            gap: 15px;
+            align-items: flex-start;
+        }
+
+        .projeto-midia {
+            width: 200px;
+            height: 130px;
+            background-color: #1e293b;
+            border-radius: 6px;
+            flex-shrink: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #475569;
+            font-size: 12px;
+        }
+
+        .projeto-info h4 {
+            margin: 0 0 8px 0;
+            color: #e2e8f0;
+        }
+
+        .projeto-info p {
+            margin: 0 0 10px 0;
+            font-size: 14px;
+            color: #94a3b8;
+        }
+
+        .projeto-links a {
+            color: #38bdf8;
+            text-decoration: none;
+            font-size: 13px;
+            margin-right: 10px;
+            border: 1px solid #38bdf8;
+            padding: 3px 10px;
+            border-radius: 4px;
+            transition: all 0.3s ease;
+            display: inline-block;
+        }
+
+        .projeto-links a:hover {
+            background-color: #38bdf8;
+            color: #0f172a;
+            box-shadow: 0 0 8px #38bdf8;
+        }
+
+        /* ===== CURSOS ===== */
+
+        .curso {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 0;
+        }
+
+        .curso-info {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+
+        .curso-nome {
+            font-size: 15px;
+            color: #e2e8f0;
+        }
+
+        .curso-foco {
+            font-size: 12px;
+            color: #64748b;
+        }
+
+        .status {
+            font-size: 12px;
+            padding: 3px 10px;
+            border-radius: 20px;
+            font-weight: bold;
+            white-space: nowrap;
+        }
+
+        .status.concluido {
+            background-color: #052e16;
+            color: #4ade80;
+            border: 1px solid #4ade80;
+        }
+
+        .status.planejado {
+            background-color: #1c1200;
+            color: #facc15;
+            border: 1px solid #facc15;
+        }
+
+        /* ===== CONTATO ===== */
+
+        /* Links de contato estilizados como botões */
+        .contato-links {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap; /* quebra linha se a tela for pequena */
+            margin-top: 15px;
+        }
+
+        .contato-links a {
+            color: #38bdf8;
+            text-decoration: none;
+            padding: 10px 20px;
+            border: 1px solid #38bdf8;
+            border-radius: 6px;
+            transition: all 0.3s ease;
+            display: inline-block;
+        }
+
+        .contato-links a:hover {
+            background-color: #38bdf8;
+            color: #0f172a;
+            box-shadow: 0 0 10px #38bdf8, 0 0 20px #38bdf8;
         }
 
         footer {
@@ -84,28 +257,193 @@
 
 <section id="projetos">
     <h2>Projetos</h2>
-    <div class="card">
-        <h3>Projetos em desenvolvimento...</h3>
-        <p>Em breve mais projetos aparecerão aqui.</p>
+
+    <button class="accordion-btn" onclick="toggleAccordion(this)">
+        Projetos em C
+        <span class="seta">▼</span>
+    </button>
+
+    <div class="accordion-conteudo">
+        <div class="projeto">
+            <div class="projeto-midia">imagem/vídeo</div>
+            <div class="projeto-info">
+                <h4>Nome do Projeto</h4>
+                <p>Descrição breve do que o projeto faz.</p>
+                <div class="projeto-links">
+                    <!-- <a href="LINK_DO_GITHUB">GitHub</a> -->
+                    <!-- <a href="LINK_DO_ITCH">itch.io</a> -->
+                </div>
+            </div>
+        </div>
+
+        <hr class="separador">
+
+        <div class="projeto">
+            <div class="projeto-midia">imagem/vídeo</div>
+            <div class="projeto-info">
+                <h4>Nome do Projeto 2</h4>
+                <p>Descrição breve do que o projeto faz.</p>
+                <div class="projeto-links">
+                    <!-- <a href="LINK_DO_GITHUB">GitHub</a> -->
+                </div>
+            </div>
+        </div>
     </div>
+
+    <button class="accordion-btn" onclick="toggleAccordion(this)">
+        Projetos em Excel
+        <span class="seta">▼</span>
+    </button>
+
+    <div class="accordion-conteudo">
+        <div class="projeto">
+            <div class="projeto-midia">imagem/vídeo</div>
+            <div class="projeto-info">
+                <h4>Nome do Projeto</h4>
+                <p>Descrição breve do que o projeto faz.</p>
+                <div class="projeto-links">
+                    <!-- <a href="LINK_DOWNLOAD">Download</a> -->
+                </div>
+            </div>
+        </div>
+    </div>
+
 </section>
 
 <section id="cursos">
     <h2>Cursos</h2>
-    <div class="card">
-        <p>Curso de Cibersegurança — Introdução a cibersegurança</p>
+
+    <button class="accordion-btn" onclick="toggleAccordion(this)">
+        Cursos Concluídos
+        <span class="seta">▼</span>
+    </button>
+
+    <div class="accordion-conteudo">
+
+        <div class="curso">
+            <div class="curso-info">
+                <span class="curso-nome">Introdução a Cibersegurança</span>
+            </div>
+            <span class="status concluido">Concluído</span>
+        </div>
+
+        <hr class="separador">
+
+        <div class="curso">
+            <div class="curso-info">
+                <span class="curso-nome">Aprendiz Administrativo</span>
+            </div>
+            <span class="status concluido">Concluído</span>
+        </div>
+
     </div>
+
+    <button class="accordion-btn" onclick="toggleAccordion(this)">
+        Áreas para Cursar
+        <span class="seta">▼</span>
+    </button>
+
+    <div class="accordion-conteudo">
+
+        <div class="curso">
+            <div class="curso-info">
+                <span class="curso-nome">Elétrica</span>
+                <span class="curso-foco">foco em manutenção e construção de sistemas</span>
+            </div>
+            <span class="status planejado">Planejado</span>
+        </div>
+
+        <hr class="separador">
+
+        <div class="curso">
+            <div class="curso-info">
+                <span class="curso-nome">Cibersegurança Avançada</span>
+                <span class="curso-foco">foco em pentest, defesa de redes, análise e avaliação de sistemas</span>
+            </div>
+            <span class="status planejado">Planejado</span>
+        </div>
+
+        <hr class="separador">
+
+        <div class="curso">
+            <div class="curso-info">
+                <span class="curso-nome">Power BI</span>
+                <span class="curso-foco">foco em visualização e relatórios de dados</span>
+            </div>
+            <span class="status planejado">Planejado</span>
+        </div>
+
+        <hr class="separador">
+
+        <div class="curso">
+            <div class="curso-info">
+                <span class="curso-nome">Análise de Dados e Sistemas</span>
+                <span class="curso-foco">foco em interpretação de dados e otimização de sistemas</span>
+            </div>
+            <span class="status planejado">Planejado</span>
+        </div>
+
+        <hr class="separador">
+
+        <div class="curso">
+            <div class="curso-info">
+                <span class="curso-nome">Resolução de Problemas com Softwares e Códigos</span>
+                <span class="curso-foco">foco em diagnóstico, correção de falhas técnicas e resolução de problemas usando software e códigos</span>
+            </div>
+            <span class="status planejado">Planejado</span>
+        </div>
+
+    </div>
+
 </section>
 
 <section id="contato">
     <h2>Contato</h2>
     <p>Email: igordeabreuengracia@hotmail.com</p>
-    <p>GitHub: https://github.com/dev-igorabreu</p>
+
+    <!-- Links clicáveis de contato — target="_blank" abre em nova aba -->
+    <div class="contato-links">
+        <a href="https://github.com/dev-igorabreu" target="_blank">GitHub</a>
+        <a href="https://www.linkedin.com/in/igor-de-abreu-44836233b/" target="_blank">LinkedIn</a>
+    </div>
 </section>
 
 <footer>
     <p>© 2026 - Igor de Abreu</p>
 </footer>
+
+<script>
+    // =============================================
+    // FUNÇÃO: toggleAccordion
+    // =============================================
+    // Chamada toda vez que o usuário clica num botão de categoria.
+    // Recebe o botão clicado como parâmetro (btn).
+    // =============================================
+    function toggleAccordion(btn) {
+
+        // nextElementSibling = pega o elemento HTML que vem logo depois do botão
+        // No nosso caso, é sempre a div com o conteúdo do accordion
+        const conteudo = btn.nextElementSibling;
+
+        // classList.contains("aberto") verifica se a classe "aberto" existe no elemento
+        // Retorna true se existir, false se não existir
+        const estaAberto = conteudo.classList.contains("aberto");
+
+        // querySelectorAll(".accordion-conteudo") seleciona TODOS os elementos com essa classe
+        // forEach percorre cada um deles e executa a função passada
+        // classList.remove("aberto") remove a classe — o CSS esconde o elemento quando não tem a classe
+        document.querySelectorAll(".accordion-conteudo").forEach(c => c.classList.remove("aberto"));
+        document.querySelectorAll(".accordion-btn").forEach(b => b.classList.remove("ativo"));
+
+        // O ! (NOT) inverte o valor booleano — !true vira false, !false vira true
+        // Se estaAberto era false (estava fechado), !false = true, então entra no if e abre
+        // Se estaAberto era true (estava aberto), !true = false, então não entra no if — fica fechado
+        if (!estaAberto) {
+            conteudo.classList.add("aberto"); // adiciona a classe que o CSS usa para mostrar o conteúdo
+            btn.classList.add("ativo");        // adiciona a classe que gira a seta ▼ para ▲
+        }
+    }
+</script>
 
 </body>
 </html>
